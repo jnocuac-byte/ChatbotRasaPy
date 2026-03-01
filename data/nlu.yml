@@ -1,0 +1,78 @@
+version: "3.1"
+
+nlu:
+- intent: saludar
+  examples: |
+    - hola
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - hay alguien ahí?
+    - hola bot
+    - hey
+    - vamos
+    - vamos a empezar
+
+- intent: despedirse
+  examples: |
+    - adiós
+    - chao
+    - hasta luego
+    - nos vemos
+    - que tengas buen día
+    - que tengas buena tarde
+    - que tengas buena noche
+    - hasta pronto
+    - hasta la próxima
+    - hasta mañana
+    - hasta la vista
+
+- intent: afirmar
+  examples: |
+    - sí
+    - y
+    - por supuesto
+    - eso suena bien
+    - correcto
+    - claro
+    - acepto
+    - exacto
+
+- intent: negar
+  examples: |
+    - no
+    - n
+    - nunca
+    - no lo creo
+    - no es correcto
+    - no es así
+    - no es verdad
+    - para nada
+    - no quiero
+
+- intent: agendar_cita
+  examples: |
+    - quiero pedir una cita médica
+    - necesito ver a un doctor
+    - me gustaría programar una consulta
+    - agendar cita para mañana
+    - necesito un médico de salud general
+
+- intent: elegir_especialidad
+  examples: |
+    - necesito [medicina general](especialidad)
+    - quiero ir a [odontología](especialidad)
+    - una cita para [pediatría](especialidad)
+    - para mi hijo [pediatría](especialidad)
+    - con el dentista en [odontología](especialidad)
+    - [medicina general](especialidad) por favor
+
+- intent: preguntar_bot_humano
+  examples: |
+    - ¿Eres un bot o un humano?
+    - ¿Eres un bot?
+    - ¿Eres un humano?
+    - ¿Puedes decirme si eres un bot o un humano?
+    - ¿Eres una persona o un programa?
+    - ¿Eres un programa de inteligencia artificial?
+    - ¿Eres un asistente virtual?

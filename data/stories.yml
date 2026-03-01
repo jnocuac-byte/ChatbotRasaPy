@@ -1,0 +1,19 @@
+version: "3.1"
+
+stories:
+
+- story: flujo completo de cita médica
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+  - intent: agendar_cita
+  - action: utter_preguntar_especialidad
+  - intent: elegir_especialidad
+  - action: utter_confirmar_especialidad
+  - intent: afirmar
+  - action: utter_cita_finalizada
+
+- story: pregunta por identidad
+  steps:
+  - intent: preguntar_bot_humano
+  - action: utter_soy_bot

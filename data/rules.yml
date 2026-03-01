@@ -1,0 +1,18 @@
+version: "3.1"
+
+rules:
+
+- rule: Saludar siempre que el usuario diga hola
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+
+- rule: Despedirse siempre
+  steps:
+  - intent: despedirse
+  - action: utter_despedirse
+
+- rule: Decir 'Soy un bot' siempre que el usuario pregunte si es un bot o humano
+  steps:
+  - intent: preguntar_bot_humano
+  - action: utter_soy_bot

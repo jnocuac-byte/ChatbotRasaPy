@@ -1,0 +1,12 @@
+﻿# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Archivos de Rasa que no suelen subirse (opcional)
+.rasa/
+models/

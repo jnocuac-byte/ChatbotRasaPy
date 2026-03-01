@@ -1,0 +1,44 @@
+version: "3.1"
+
+intents:
+  - saludar
+  - despedirse
+  - afirmar
+  - negar
+  - agendar_cita
+  - preguntar_bot_humano
+  - elegir_especialidad
+
+entities:
+  - especialidad
+
+slots:
+  especialidad:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: especialidad
+
+responses:
+  utter_saludar:
+  - text: "¡Hola! Soy tu asistente médico virtual. ¿Deseas agendar una cita hoy?"
+
+  utter_preguntar_especialidad:
+  - text: "Excelente. Contamos con: Medicina General, Odontología y Pediatría. ¿Cuál necesitas?"
+
+  utter_confirmar_especialidad:
+  - text: "Entendido, he anotado que buscas una cita de {especialidad}. ¿Te gustaría agendarla para esta semana?"
+
+  utter_cita_finalizada:
+  - text: "¡Listo! Tu cita de {especialidad} ha sido reservada. Te enviaremos un SMS con los detalles. ¿Algo más?"
+
+  utter_soy_bot:
+  - text: "Soy un asistente virtual creado con Rasa y Python para ayudarte con tus trámites de salud."
+
+  utter_despedirse:
+  - text: "Gracias por confiar en nosotros. ¡Cuida tu salud! Adiós."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
