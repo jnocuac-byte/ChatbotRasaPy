@@ -30,6 +30,11 @@ Para ejecutar este proyecto en otro computador, sigue estos pasos:
   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process -Force .\.venv\Scripts\Activate.ps1
   ```
 
+# En Linux:
+  ```bash
+  source venv/bin/activate
+  ```
+
 3. **Instalar dependencias:**
   ```bash
   pip install -r requirements.txt

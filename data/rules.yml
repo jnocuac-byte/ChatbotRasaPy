@@ -7,6 +7,12 @@ rules:
   - intent: saludar
   - action: utter_saludar
 
+- rule: Finalizar cita tras afirmación
+  steps:
+  - action: utter_confirmar_especialidad
+  - intent: afirmar
+  - action: utter_cita_finalizada
+
 - rule: Despedirse siempre
   steps:
   - intent: despedirse

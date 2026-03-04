@@ -30,13 +30,13 @@ nlu:
 - intent: afirmar
   examples: |
     - sí
-    - y
+    - si
+    - claro que sí
     - por supuesto
-    - eso suena bien
-    - correcto
-    - claro
-    - acepto
-    - exacto
+    - de acuerdo
+    - confirmar
+    - me parece bien
+    - y
 
 - intent: negar
   examples: |
